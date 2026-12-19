@@ -1,5 +1,41 @@
 Package: com.khacphong.auto
 Name: KP Auto (RootHide)
+Version: 0.9.95
+Architecture: iphoneos-arm64e
+Description: On-device element recording, floating controls, DATA and visual conditional workflows.
+Maintainer: Khac Phong
+Author: Khac Phong
+Section: Utilities
+Depends: roothide, ellekit, firmware (>= 16.0), firmware (<< 17.0)
+X-KP-Compatibility: iPhone 8/X, SE2 và A12+ · iOS 16
+Tag: role::enduser
+Filename: debs/com.khacphong.auto_0.9.95_iphoneos-arm64e.deb
+Size: 8576580
+MD5sum: 2bda23c49b61bd9fb424648ca8a46ded
+SHA1: f566398b4d8757fb042228b44e49120dccc92f93
+SHA256: 96e0cab484fbd6a22236bfadaaa9f7ba9d18153cb690663522b2495e02228bca
+SHA512: 4ef560bf830c0303207ef62fec4cd174fdfcf17ff8d27e3801585b58cb819a430038e991241a85e6e8e30e7ef74dc466a89dd4c4661911b9e486bca5229303d9
+
+Package: com.khacphong.auto
+Name: KP Auto (Dopamine)
+Version: 0.9.95
+Architecture: iphoneos-arm64
+Description: On-device element recording, floating controls, DATA and visual conditional workflows.
+Maintainer: Khac Phong
+Author: Khac Phong
+Section: Utilities
+Depends: ellekit, firmware (>= 16.0), firmware (<< 17.0)
+X-KP-Compatibility: iPhone 8/X, SE2 và A12+ · iOS 16
+Tag: role::enduser
+Filename: debs/com.khacphong.auto_0.9.95_iphoneos-arm64.deb
+Size: 8576992
+MD5sum: 743e4d21305a3a9d4fb4ddd9211bd0e2
+SHA1: 1763f6dce0b2a3c55ccabe493b5a48535666c094
+SHA256: 3431ba3a34d5b13e6d7b5b31d0c50f670b9c991268e019e2cfb953d5fca0d55f
+SHA512: 169f08e640e602da956717d2ab2cc6a7005c90264bf6be63016ff9acb314dea4cd23723e135778765d96cf2161314840930da4c827a0e9d56950dc0cf78ffc0e
+
+Package: com.khacphong.auto
+Name: KP Auto (RootHide)
 Version: 0.9.94-6
 Architecture: iphoneos-arm64e
 Description: On-device element recording, floating controls, DATA and visual conditional workflows.
