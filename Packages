@@ -6677,3 +6677,35 @@ MD5sum: 47481b1fd57a7b54b8b37fd62311bb53
 SHA1: f0d7467f1dc70941ec6d04aecdd6e2e3d61d1c24
 SHA256: a4d80f3e320925427619f2948564a803cbdb52bc78a93e180a874445d83e8315
 SHA512: 0595296884e5d7ce7a79823b9c9435c07c80316634927eccaaf1e9488bc4b5752be66d9380941bcd18102e76351eaf146517daeb4fc381fcdc5f0c56564e080c
+
+Package: com.proxymanager.usb
+Name: ProxyManager USB
+Version: 0.3.4-1
+Architecture: iphoneos-arm64
+Description: USB cellular proxy, confirmed VPS transfer and automatic tunnel recovery after IP reset.
+Maintainer: ProxyManager
+Author: ProxyManager
+Section: Utilities
+Depends: firmware (>= 16.0), firmware (<< 17.0), com.proxymanager.native (>= 0.1.4-1)
+Filename: debs/com.proxymanager.usb_0.3.4-1_iphoneos-arm64.deb
+Size: 52794
+MD5sum: ab866f9e13a6358da925e629953c2d08
+SHA1: 89b7629f5ab91795de10538db78321a3ae6e744a
+SHA256: 2b1390bfa076dcf749a9bb6de1845bfb79a72182c2e6fd03733ea7e23d0d9cf4
+SHA512: dfca6ab8ea408e242b41532b4aff4d14b5f5bfdcfdd4f86e27fc44a8ec26924638a8e8d03bd1a5f18390fd671e80a1be1c79c30543be7ac1193cb778ce759214
+
+Package: com.proxymanager.usb
+Name: ProxyManager USB
+Version: 0.3.4-1
+Architecture: iphoneos-arm64e
+Description: USB cellular proxy, confirmed VPS transfer and automatic tunnel recovery after IP reset.
+Maintainer: ProxyManager
+Author: ProxyManager
+Section: Utilities
+Depends: firmware (>= 16.0), firmware (<< 17.0), roothide, com.proxymanager.native (>= 0.1.4-1)
+Filename: debs/com.proxymanager.usb_0.3.4-1_iphoneos-arm64e.deb
+Size: 51780
+MD5sum: 8527070d4f395b7a74837fe36ed6f5b3
+SHA1: 0d1b35fb1c63c854982c9c4c950ce66e6fb57830
+SHA256: 7df7c2826456e9cd3fd5573da1fb9464c9818f8f50935f406b5b8a3723eb3b37
+SHA512: cad226fe0b81ec4dc307309f7723a1f306bc6cf7e2cefcc2e22238c5678233f1952aec70c5689e171d20b4e3f0607dc63d3d43373bb99f9c58e35191379d6d8e
